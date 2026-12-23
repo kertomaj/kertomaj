@@ -44,6 +44,12 @@ flowchart TD
 
 I’m currently exploring document retrieval with Qdrant and how AI agents can use tools through MCP.
 
+## Training
+
+**[AI Automator · GoIT](certificates/GoIT-AI-Automator.pdf)** · 21 December 2026 · Certificate ID 49354
+
+243 hours of training and four individual projects covering AI agents, marketing, sales and customer support automation.
+
 ## Beyond workflows
 
 I also built [Deep Indigo Glass](https://github.com/kertomaj/deep-indigo-glass-n8n), a custom CSS theme for the n8n editor.
