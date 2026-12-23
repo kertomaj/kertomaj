@@ -7,7 +7,7 @@
 
 I build n8n workflows for sales and support teams. My projects connect the places where customers reach out with the tools teams use to follow up.
 
-## Featured workflow · Lead routing
+## Featured workflow · [Lead routing](https://github.com/kertomaj/n8n-ai-lead-routing)
 
 A prospect submits a website form. The workflow evaluates the request, records the lead and routes follow-up actions based on the result.
 
@@ -28,11 +28,11 @@ flowchart TD
 
 | Project | What the workflow does |
 | --- | --- |
-| Call analysis | Transcribes recordings with AssemblyAI and labels calls by topic and sentiment for review in Google Sheets. |
-| Support ticket routing | Classifies requests, tracks response deadlines and escalates overdue tickets through Slack and Gmail. |
-| BANT sales agent | Asks about budget, decision authority, needs and timing, then creates a lead in Zoho CRM. |
-| Email assistant | Assigns a P1–P4 priority, flags messages for human review and prepares Gmail drafts. |
-| Telegram shop assistant | Answers questions about a sample embroidered clothing store and remembers earlier messages in the conversation. |
+| [Call analysis](https://github.com/kertomaj/n8n-ai-call-analysis) | Transcribes recordings with AssemblyAI and labels calls by topic and sentiment in an n8n data table, then marks the source row as done in Google Sheets. |
+| [Support ticket routing](https://github.com/kertomaj/n8n-ai-ticket-routing) | Classifies requests, tracks response deadlines and escalates overdue tickets through Slack and Gmail. |
+| [BANT sales agent](https://github.com/kertomaj/n8n-bant-sales-agent) | Asks about budget, decision authority, needs and timing, then creates a lead in Zoho CRM. |
+| [Email assistant](https://github.com/kertomaj/n8n-ai-email-assistant) | Assigns a P1–P4 priority, flags messages for human review and prepares Gmail drafts. |
+| [Telegram shop assistant](https://github.com/kertomaj/n8n-telegram-shop-assistant) | Answers questions about a sample embroidered clothing store and remembers earlier messages in the conversation. |
 
 [Browse portfolio examples on Freelancehunt ↗](https://freelancehunt.com/freelancer/kertomaj.html#portfolio)
 
