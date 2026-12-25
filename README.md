@@ -22,7 +22,7 @@ flowchart TD
   style C fill:#373080,color:#fff,stroke:#a5b4fc
 ```
 
-[View the lead routing case study ↗](https://freelancehunt.com/showcase/work/ai-kvalifikatsiya-zayavok-iz-saytu-n8n/2123834.html)
+[View the lead routing case study ↗](https://orchid-helenium-332.notion.site/41e3ae197da48178a3fde730be5e3abe)
 
 ## More portfolio projects
 
@@ -34,7 +34,7 @@ flowchart TD
 | [Email assistant](https://github.com/kertomaj/n8n-ai-email-assistant) | Assigns a P1–P4 priority, flags messages for human review and prepares Gmail drafts. |
 | [Telegram shop assistant](https://github.com/kertomaj/n8n-telegram-shop-assistant) | Answers questions about a sample embroidered clothing store and remembers earlier messages in the conversation. |
 
-[Browse portfolio examples on Freelancehunt ↗](https://freelancehunt.com/freelancer/kertomaj.html#portfolio)
+[Browse portfolio examples on Notion ↗](https://orchid-helenium-332.notion.site/Andrii-Berendiaiev-AI-Automator-Portfolio-40e3ae197da4812e816bf25cb19262a1)
 
 ## Tools I use
 
